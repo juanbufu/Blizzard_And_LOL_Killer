@@ -1,2 +1,9 @@
 # Blizzard_And_LOL_Killer
-C#写的WPF程序，打开后输入时间，在指定时间内每0.1s杀死相关进程，有自启功能，只有利用外部软件或者内部清盘能杀死
+
+**English (primary)** | [简体中文](README.zh-CN.md)
+
+A C# / WPF Windows application that repeatedly terminates selected game processes during a user-specified time period.
+
+The original project description states that it checks every 0.1 seconds, supports automatic startup, and requires external software or an internal disk cleanup to stop it during that period.
+
+Open `BlizzadKiller.sln` to inspect the project. See [LICENSE](LICENSE) for the repository's license terms.
